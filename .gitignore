@@ -1,0 +1,23 @@
+# Local and packaged builds
+/source/build/
+*.app/
+*.dSYM/
+*.zip
+*.o
+*.dmg
+DerivedData/
+
+# macOS and editor files
+.DS_Store
+*.xcuserstate
+xcuserdata/
+
+# Private runtime data and local test output
+state.json
+*.log
+*.log.[0-9]*
+*.sock
+watcher.lock
+Backups/
+.env
+.env.*
